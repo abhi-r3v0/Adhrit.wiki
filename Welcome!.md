@@ -46,8 +46,8 @@ Well, we have got your back! You can tell the tool what you want and you'll be g
 
 * **Cleaner code**
   > _“Clean code always looks like it was written by someone who cares.”  -  Robin C. Martin._ 
-
-That's right! We care for you! This project strictly follows python pep8 conventions. We thrive to make the code self-explanatory. 
+  
+  That's right! We care for you! This project strictly follows python pep8 conventions. We thrive to make the code self-explanatory. 
 ---
 
 Like this tool? Would like to give it a try? Great! Head to the **Installation** section.
