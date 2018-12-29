@@ -44,8 +44,7 @@ Well, we have got your back! You can tell the tool what you want and you'll be g
 
   On the long run, we aspire to build a full-fledged tool for Android security, be it CTFs, malware analysis or penetration testing. A one-stop for all the Android security needs! The choice of using the tool for a particular purpose will be left with the user to make.
 
-* ** Cleaner code**
-
+* **Cleaner code**
   > _“Clean code always looks like it was written by someone who cares.”  -  Robin C. Martin._ 
 That's right! We care for you! This project strictly follows python pep8 conventions. We thrive to make the code self-explanatory. 
 ---
