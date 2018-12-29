@@ -12,7 +12,7 @@ Once you make sure these are available and working on your Linux box, go to your
 
 ## Cloning The Tool
 
-git clone https://github.com/abhi-r3v0/Adhrit.git
+`git clone https://github.com/abhi-r3v0/Adhrit.git`
 
 ## Installing Dependencies
 
