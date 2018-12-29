@@ -1,5 +1,3 @@
-![](Docs/images/banner.v3.png)
-
 ADHRIT is an open source initiative to build a light-weight, extensively flexible and easily comprehensible Android application security tool.
 
 
