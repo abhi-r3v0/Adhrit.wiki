@@ -19,7 +19,8 @@ Started-off as a hobby by a CTF player. Automating redundant tasks was an import
 
 With so many other tools in the wild for the same purpose, what makes this one different?
 
-* Easy to setup
+* **Easy to setup**
+
   Setting up the tool is as easy as running the `installer script` and adding two lines to the `config file` that ships with the tool. We're constantly trying to keep the dependencies as fewer as possible. If you're going to use Docker container, you're free from this little hassle too!
 
 * Easy to understand
