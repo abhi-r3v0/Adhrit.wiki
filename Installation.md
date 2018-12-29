@@ -1,4 +1,4 @@
-# Getting Started
+## Getting Started
 
 First of all, if you liked the project, go to the project URL here and please consider giving us a star. It motivates us to do more! 
 
